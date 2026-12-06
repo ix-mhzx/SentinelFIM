@@ -1,0 +1,3 @@
+Quarterly hardening checklist
+- rotate keys
+- review firewall rules

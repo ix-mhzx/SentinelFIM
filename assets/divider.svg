@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="26" viewBox="0 0 1000 26" role="presentation">
+<defs><linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#FFD700" stop-opacity="0"/><stop offset=".25" stop-color="#FFD700"/><stop offset=".5" stop-color="#D4AF37"/><stop offset=".75" stop-color="#FF9F1C"/><stop offset="1" stop-color="#FF9F1C" stop-opacity="0"/></linearGradient>
+<filter id="g"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<style>.m{animation:mv 5s ease-in-out infinite alternate} @keyframes mv{from{transform:translateX(-300px)}to{transform:translateX(300px)}}</style>
+<rect x="40" y="12" width="920" height="2" fill="url(#d)" filter="url(#g)"/>
+<g class="m" filter="url(#g)"><circle cx="500" cy="13" r="4" fill="#fff"/></g>
+<path d="M500 3 L510 13 L500 23 L490 13Z" fill="#070605" stroke="#D4AF37" stroke-width="1.5"/>
+</svg>

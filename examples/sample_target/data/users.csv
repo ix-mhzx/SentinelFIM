@@ -1,0 +1,4 @@
+id,user,role
+1,alice,admin
+2,bob,analyst
+3,carol,viewer
